@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DH 101: Digital Humanities in the Age of AI - 16-Bit Sci-Fi Terminal & Academic Portfolio" />
+  <title>DH 101 // Sci-Fi 16-Bit Terminal</title>
+
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Dynamic Starfield Background Canvas -->
+  <canvas id="starfield-canvas"></canvas>
+
+  <!-- CRT Screen Overlay & Vignette -->
+  <div class="crt-overlay"></div>
+  <div class="crt-vignette"></div>
+
+  <!-- Main Site Wrapper -->
+  <div class="site-wrapper">
+
+    <!-- Top Telemetry & Cockpit Bar -->
+    <header class="hud-telemetry pixel-corners">
+      <div class="hud-telemetry-left">
+        <div class="telemetry-item">
+          <div class="led-diode"></div>
+          <span class="telemetry-label">SYSTEM:</span>
+          <span class="telemetry-value">ONLINE</span>
+        </div>
+        <div class="telemetry-item">
+          <div class="led-diode amber"></div>
+          <span class="telemetry-label">SECTOR:</span>
+          <span class="telemetry-value">SPRING 2026</span>
+        </div>
+        <div class="telemetry-item">
+          <div class="led-diode magenta"></div>
+          <span class="telemetry-label">CORPUS:</span>
+          <span class="telemetry-value">DH-101</span>
+        </div>
+      </div>
+
+      <div class="hud-controls">
+        <button class="btn-pixel btn-small" id="btn-toggle-sfx" title="Toggle 16-bit sound effects">SFX: ON</button>
+        <button class="btn-pixel btn-small" id="btn-toggle-crt" title="Toggle CRT scanline filter">CRT: OFF</button>
+        <button class="btn-pixel btn-small btn-amber" id="btn-cycle-theme" title="Cycle visual color theme">
+          THEME: <span id="theme-status-label">CYAN</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Cockpit Masthead -->
+    <section class="hud-masthead pixel-corners">
+      <div class="masthead-grid"></div>
+      <div class="masthead-inner">
+        <div class="masthead-brand">
+          <div class="pixel-logo-icon">
+            <!-- 16-Bit Retro Terminal / Chip SVG -->
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="4" width="28" height="20" fill="#00f0ff" fill-opacity="0.2" stroke="#00f0ff" stroke-width="2"/>
+              <rect x="6" y="8" width="8" height="6" fill="#00ff66"/>
+              <rect x="18" y="8" width="8" height="2" fill="#ffbe0b"/>
+              <rect x="18" y="12" width="5" height="2" fill="#ff007f"/>
+              <rect x="6" y="16" width="20" height="2" fill="#00f0ff"/>
+              <path d="M10 24V28H22V24" stroke="#00f0ff" stroke-width="2"/>
+              <line x1="6" y1="28" x2="26" y2="28" stroke="#00f0ff" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="masthead-titles">
+            <h1>DH 101 // DIGITAL HUMANITIES</h1>
+            <div class="subtitle">&gt; MAKING &amp; CRITIQUE IN THE AGE OF ARTIFICIAL INTELLIGENCE</div>
+          </div>
+        </div>
+
+        <div class="masthead-meta">
+          <span class="system-code">[MISSION DECK READY]</span>
+          <span>HUMAN-MACHINE COLLABORATION ARCHIVE</span>
+          <span>STAR-DATE: 2026.04 // CAMBRIDGE, MA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main HUD Navigation Tabs -->
+    <nav class="hud-nav-container" aria-label="Main Navigation">
+      <ul class="hud-nav-tabs">
+        <li class="hud-nav-item">
+          <a href="#home" class="hud-tab-link active" data-tab="home">
+            <span class="tab-index">[01]</span>
+            <span>HOME</span>
+          </a>
+        </li>
+        <li class="hud-nav-item">
+          <a href="#makes" class="hud-tab-link" data-tab="makes">
+            <span class="tab-index">[02]</span>
+            <span>MAKES (13)</span>
+          </a>
+        </li>
+        <li class="hud-nav-item">
+          <a href="#reflections" class="hud-tab-link" data-tab="reflections">
+            <span class="tab-index">[03]</span>
+            <span>REFLECTIONS</span>
+          </a>
+        </li>
+        <li class="hud-nav-item">
+          <a href="#pages" class="hud-tab-link" data-tab="pages">
+            <span class="tab-index">[04]</span>
+            <span>PAGES</span>
+          </a>
+        </li>
+        <li class="hud-nav-item">
+          <a href="#cv" class="hud-tab-link" data-tab="cv">
+            <span class="tab-index">[05]</span>
+            <span>CURRICULUM VITAE</span>
+          </a>
+        </li>
+        <li class="hud-nav-item">
+          <a href="#ailog" class="hud-tab-link" data-tab="ailog">
+            <span class="tab-index">[06]</span>
+            <span>AI USE LOG</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- ====================================================================
+         VIEW 1: MISSION HUB (HOME)
+         ==================================================================== -->
+    <main id="view-home" class="hud-view active">
+      <div class="home-hero-grid">
+        <div class="home-briefing pixel-box pixel-corners">
+          <div class="badge-16bit amber" style="margin-bottom: 0.75rem;">// TRANSMISSION RECEIVED // COMM-CHANNEL 01</div>
+          <h2>WELCOME TO THE DH 101 TERMINAL</h2>
+          <p>
+            This terminal serves as the central digital portfolio for <strong>Digital Humanities 101 (Spring 2026)</strong>. 
+            Throughout this course, we interrogate what it means to create, analyze, and reflect in an era 
+            dominated by foundation models, synthetic media, and planetary-scale computing.
+          </p>
+          <p>
+            Explore weekly <strong>Makes</strong> (computational artifacts spanning reverse engineering, distant reading, bots, 
+            and interactive games), <strong>Weekly Reflections</strong> probing philosophical inquiry, 
+            and our verified <strong>AI Use Log</strong> maintaining strict transparency in human-machine collaboration.
+          </p>
+
+          <div style="margin-top: 1.25rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+            <a href="#makes" class="btn-pixel">
+              <span>EXPLORE MAKES &gt;&gt;</span>
+            </a>
+            <a href="#cv" class="btn-pixel btn-accent">
+              <span>VIEW CV DOSSIER &gt;&gt;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="home-stats-card pixel-box pixel-corners">
+          <div class="badge-16bit green" style="margin-bottom: 0.75rem;">// TELEMETRY READOUT</div>
+          
+          <div class="stat-row">
+            <span class="stat-label">TOTAL MAKES:</span>
+            <span class="stat-num">13</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">REFLECTIONS:</span>
+            <span class="stat-num">13</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">CORE PAGES:</span>
+            <span class="stat-num">05</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">AI PROTOCOLS:</span>
+            <span class="stat-num" style="color: var(--accent-green);">STRICT</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">CV STATUS:</span>
+            <span class="stat-num" style="color: var(--accent-magenta);">ACTIVE</span>
+          </div>
+
+          <div style="margin-top: 1rem; font-size: 0.75rem; color: var(--text-dim); text-align: center;">
+            STANDALONE ZERO-BUILD SYSTEM
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Launch Deck -->
+      <section class="home-quick-deck">
+        <a href="#makes" class="quick-card pixel-corners">
+          <div>
+            <div class="quick-card-header">
+              <span class="badge-16bit">[SECTION 02]</span>
+              <span class="telemetry-value">13 WEEKS</span>
+            </div>
+            <h3 class="quick-card-title">COURSE MAKES</h3>
+            <p class="quick-card-desc">
+              Weekly computational artifacts from reverse engineering commercial models to geospatial mapping and 16-bit interactive games.
+            </p>
+          </div>
+          <div class="quick-card-footer">
+            <span>LAUNCH DECK</span> &gt;&gt;
+          </div>
+        </a>
+
+        <a href="#reflections" class="quick-card pixel-corners">
+          <div>
+            <div class="quick-card-header">
+              <span class="badge-16bit amber">[SECTION 03]</span>
+              <span class="telemetry-value">INQUIRIES</span>
+            </div>
+            <h3 class="quick-card-title">WEEKLY REFLECTIONS</h3>
+            <p class="quick-card-desc">
+              Critical essays addressing algorithmic authorship, environmental compute costs, and the human condition in the machine age.
+            </p>
+          </div>
+          <div class="quick-card-footer">
+            <span>READ LOGS</span> &gt;&gt;
+          </div>
+        </a>
+
+        <a href="#cv" class="quick-card pixel-corners" style="border-color: rgba(255, 0, 127, 0.4);">
+          <div>
+            <div class="quick-card-header">
+              <span class="badge-16bit magenta">[SECTION 05]</span>
+              <span class="telemetry-value">DOSSIER</span>
+            </div>
+            <h3 class="quick-card-title">CURRICULUM VITAE</h3>
+            <p class="quick-card-desc">
+              Academic credentials, technical research background, publications, and printable formal CV format.
+            </p>
+          </div>
+          <div class="quick-card-footer" style="color: var(--accent-magenta);">
+            <span>ACCESS DOSSIER</span> &gt;&gt;
+          </div>
+        </a>
+
+        <a href="#ailog" class="quick-card pixel-corners">
+          <div>
+            <div class="quick-card-header">
+              <span class="badge-16bit green">[SECTION 06]</span>
+              <span class="telemetry-value">AUDIT LOG</span>
+            </div>
+            <h3 class="quick-card-title">AI USE AUDIT</h3>
+            <p class="quick-card-desc">
+              Real-time transparency log documenting prompts, model recommendations, decisions, and interactive log generator.
+            </p>
+          </div>
+          <div class="quick-card-footer">
+            <span>INSPECT AUDIT</span> &gt;&gt;
+          </div>
+        </a>
+      </section>
+
+      <!-- Transmission Box / Course Manifesto -->
+      <div class="transmission-box amber pixel-corners">
+        <div class="transmission-header">
+          <span>// DIRECTIVE:</span>
+          <span>CRITICAL HUMANISTIC COMPUTATION</span>
+        </div>
+        <p style="font-size: 0.95rem; line-height: 1.6;">
+          "The digital humanist does not surrender thought to the algorithm, nor retreat into anti-computational nostalgia. 
+          We open the machine, trace its wires, audit its datasets, calculate its ecological debts, and craft creative artifacts 
+          that reclaim human imagination."
+        </p>
+      </div>
+    </main>
+
+    <!-- ====================================================================
+         VIEW 2: MAKES DECK
+         ==================================================================== -->
+    <section id="view-makes" class="hud-view">
+      <div class="panel-header-bar">
+        <div class="panel-title">
+          <span class="panel-title-tag">[MISSION_LOGS]</span>
+          <span>COURSE MAKES &amp; ARTIFACTS</span>
+        </div>
+        <div style="font-size: 0.8rem; color: var(--text-dim);">
+          SELECT A WEEK TO INSPECT CODE, ARTIFACTS &amp; NOTES
+        </div>
+      </div>
+
+      <div class="makes-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="makes-sidebar pixel-corners">
+          <div class="makes-sidebar-title">// SELECT MISSION WEEK:</div>
+          <ul class="makes-list" id="makes-list-container">
+            <!-- Populated via JavaScript -->
+          </ul>
+        </aside>
+
+        <!-- Main Make Detail Viewer -->
+        <div class="make-content-container pixel-corners" id="make-detail-view">
+          <!-- Populated via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         VIEW 3: REFLECTIONS LOG
+         ==================================================================== -->
+    <section id="view-reflections" class="hud-view">
+      <div class="panel-header-bar">
+        <div class="panel-title">
+          <span class="panel-title-tag">[INQUIRY_TRANSMISSIONS]</span>
+          <span>WEEKLY CRITICAL REFLECTIONS</span>
+        </div>
+        <span class="badge-16bit amber">WEEKS 01 — 13 LOGGED</span>
+      </div>
+
+      <div class="reflections-feed" id="reflections-feed-container">
+        <!-- Populated via JavaScript -->
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         VIEW 4: CORE PAGES
+         ==================================================================== -->
+    <section id="view-pages" class="hud-view">
+      <div class="panel-header-bar">
+        <div class="panel-title">
+          <span class="panel-title-tag">[DOCUMENTATION]</span>
+          <span>CORE COURSE PAGES</span>
+        </div>
+        <span class="badge-16bit">STANDARDS &amp; PHILOSOPHY</span>
+      </div>
+
+      <!-- Sub Navigation -->
+      <nav class="pages-subnav" id="pages-subnav-container" aria-label="Core Pages Navigation">
+        <!-- Populated via JavaScript -->
+      </nav>
+
+      <!-- Active Page Body -->
+      <article class="page-content-box pixel-corners" id="page-detail-view">
+        <!-- Populated via JavaScript -->
+      </article>
+    </section>
+
+    <!-- ====================================================================
+         VIEW 5: CURRICULUM VITAE (CV TAB)
+         ==================================================================== -->
+    <section id="view-cv" class="hud-view">
+      <div class="cv-container pixel-corners">
+        
+        <!-- CV Toolbar -->
+        <div class="cv-top-toolbar">
+          <div class="cv-toolbar-title">
+            <span class="led-diode magenta"></span>
+            <span>ACADEMIC DOSSIER // CURRICULUM VITAE</span>
+          </div>
+          <div class="cv-actions">
+            <button class="btn-pixel btn-small btn-amber" id="btn-print-cv" title="Print or Export as PDF">
+              <span>[PRINT / PDF EXPORT]</span>
+            </button>
+            <button class="btn-pixel btn-small" id="btn-copy-cv" title="Copy text dossier to clipboard">
+              <span>[COPY CONTACT]</span>
+            </button>
+            <a href="pages/cv.md" download class="btn-pixel btn-small" title="Download raw markdown CV">
+              <span>[DOWNLOAD .MD]</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Inner CV Dossier -->
+        <div class="cv-inner-dossier">
+
+          <!-- Identity Banner -->
+          <div class="cv-identity-banner">
+            <div class="cv-pixel-avatar">
+              <!-- Pixel Silhouette Avatar SVG -->
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" fill="#0b0f1f"/>
+                <rect x="10" y="6" width="12" height="10" fill="#00f0ff"/>
+                <rect x="8" y="10" width="16" height="4" fill="#00f0ff"/>
+                <rect x="12" y="10" width="2" height="2" fill="#000"/>
+                <rect x="18" y="10" width="2" height="2" fill="#000"/>
+                <rect x="12" y="13" width="8" height="1" fill="#000"/>
+                <rect x="6" y="18" width="20" height="10" fill="#ff007f"/>
+                <rect x="10" y="20" width="12" height="8" fill="#182245"/>
+                <rect x="14" y="22" width="4" height="4" fill="#ffbe0b"/>
+              </svg>
+            </div>
+
+            <div class="cv-name-block">
+              <h1>OPERATIVE // DIGITAL HUMANIST</h1>
+              <div class="cv-tagline">&gt; Scholar of Critical AI Studies &amp; Computational Culture</div>
+              <div class="cv-affil">Department of Digital Humanities &amp; Computer Science</div>
+            </div>
+
+            <div class="cv-contact-readout">
+              <div><strong>COMM:</strong> operative@dh101.digital</div>
+              <div><strong>LOC:</strong> Cambridge, MA / Online</div>
+              <div><strong>REPO:</strong> <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com/dh101</a></div>
+              <div><strong>STATUS:</strong> AVAILABLE FOR RESEARCH</div>
+            </div>
+          </div>
+
+          <!-- Section: Academic Profile -->
+          <div class="cv-section">
+            <h2 class="cv-section-title">
+              <span class="cv-section-tag">[01]</span>
+              <span>ACADEMIC PROFILE &amp; RESEARCH FOCUS</span>
+            </h2>
+            <div class="cv-item-desc">
+              Digital Humanities scholar and computational researcher investigating the political economy of generative artificial intelligence, 
+              algorithmic bias, distant reading in cultural heritage archives, and 16-bit retro computing architectures as critical alternatives 
+              to hyperscale compute systems.
+            </div>
+          </div>
+
+          <!-- Section: Education -->
+          <div class="cv-section">
+            <h2 class="cv-section-title">
+              <span class="cv-section-tag">[02]</span>
+              <span>EDUCATION</span>
+            </h2>
+            <div class="cv-item">
+              <div class="cv-item-header">
+                <span class="cv-item-title">Bachelor of Arts in Digital Humanities &amp; Computer Science (Honors)</span>
+                <span class="cv-item-date">EXPECTED MAY 2027</span>
+              </div>
+              <div class="cv-item-sub">University Academic Program — Cambridge, MA</div>
+              <div class="cv-item-desc">
+                <ul>
+                  <li><strong>Core Coursework:</strong> DH 101: Digital Humanities in the Age of AI, Computational Text Analytics, Data Structures, Digital Surveillance &amp; Ethics, Interactive Web Systems.</li>
+                  <li><strong>Honors &amp; Awards:</strong> Dean's List (2024–2026), Undergraduate Digital Humanities Fellowship.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Technical Skills -->
+          <div class="cv-section">
+            <h2 class="cv-section-title">
+              <span class="cv-section-tag">[03]</span>
+              <span>TECHNICAL PROFICIENCIES &amp; TOOLING</span>
+            </h2>
+            <div class="cv-skills-grid">
+              <div class="skill-category-box">
+                <h4>// PROGRAMMING &amp; WEB</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">Python (Pandas, spaCy, NLTK)</span>
+                  <span class="skill-tag">JavaScript (ES6+)</span>
+                  <span class="skill-tag">Web Audio API</span>
+                  <span class="skill-tag">HTML5 / CSS3</span>
+                  <span class="skill-tag">Git / GitHub</span>
+                </div>
+              </div>
+
+              <div class="skill-category-box">
+                <h4>// DIGITAL HUMANITIES TOOLS</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">Voyant Tools</span>
+                  <span class="skill-tag">Gephi (Network Graphs)</span>
+                  <span class="skill-tag">QGIS (Spatial Humanities)</span>
+                  <span class="skill-tag">OpenRefine</span>
+                  <span class="skill-tag">Mallet (Topic Modeling)</span>
+                </div>
+              </div>
+
+              <div class="skill-category-box">
+                <h4>// AI &amp; MACHINE LEARNING</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">LLM Prompt Engineering</span>
+                  <span class="skill-tag">Hugging Face Transformers</span>
+                  <span class="skill-tag">AI Safety Auditing</span>
+                  <span class="skill-tag">Stable Diffusion / LoRAs</span>
+                </div>
+              </div>
+
+              <div class="skill-category-box">
+                <h4>// STANDARDS &amp; ACCESSIBILITY</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">WCAG 2.1 AA Compliance</span>
+                  <span class="skill-tag">Semantic HTML</span>
+                  <span class="skill-tag">Markdown Publishing</span>
+                  <span class="skill-tag">LaTeX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Featured Projects (DH 101) -->
+          <div class="cv-section">
+            <h2 class="cv-section-title">
+              <span class="cv-section-tag">[04]</span>
+              <span>FEATURED COMPUTATIONAL MAKES &amp; PROJECTS</span>
+            </h2>
+
+            <div class="cv-item">
+              <div class="cv-item-header">
+                <span class="cv-item-title">Reverse Engineering Generative AI Interfaces (Week 01)</span>
+                <span class="cv-item-date">SPRING 2026</span>
+              </div>
+              <div class="cv-item-desc">
+                Deconstructed commercial browser interfaces to reveal latent prompt injection points, token telemetry, and the perceptual illusions of text generation cursors.
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item-header">
+                <span class="cv-item-title">Distant Reading in 19th-Century Corpora (Week 06)</span>
+                <span class="cv-item-date">SPRING 2026</span>
+              </div>
+              <div class="cv-item-desc">
+                Constructed NLP tokenization and tf-idf frequency pipelines in Python to contrast macro-scale literary patterns against close-reading observations.
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item-header">
+                <span class="cv-item-title">Knowledge Graphs of Corporate AI Sponsorship (Week 08)</span>
+                <span class="cv-item-date">SPRING 2026</span>
+              </div>
+              <div class="cv-item-desc">
+                Mapped 10,000+ machine learning paper citation records in Gephi to expose institutional network clustering and the industrial consolidation of AI research.
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Experience -->
+          <div class="cv-section">
+            <h2 class="cv-section-title">
+              <span class="cv-section-tag">[05]</span>
+              <span>ACADEMIC &amp; RESEARCH EXPERIENCE</span>
+            </h2>
+
+            <div class="cv-item">
+              <div class="cv-item-header">
+                <span class="cv-item-title">Undergraduate Research Assistant — Digital Cultures Lab</span>
+                <span class="cv-item-date">SEP 2025 — PRESENT</span>
+              </div>
+              <div class="cv-item-sub">Department of Digital Humanities</div>
+              <div class="cv-item-desc">
+                <ul>
+                  <li>Maintained and cleaned optical character recognition (OCR) datasets comprising over 50,000 historical archival pages.</li>
+                  <li>Assisted faculty with data visualizations and methodological documentation for submissions to peer-reviewed journals.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item-header">
+                <span class="cv-item-title">Digital Humanities Peer Tutor</span>
+                <span class="cv-item-date">JAN 2025 — MAY 2025</span>
+              </div>
+              <div class="cv-item-sub">University Academic Technology Center</div>
+              <div class="cv-item-desc">
+                <ul>
+                  <li>Conducted weekly tutoring workshops on Python fundamentals, web development, and digital portfolio hosting via GitHub Pages.</li>
+                  <li>Reviewed student digital projects for accessibility (WCAG) compliance.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Presentations & Affiliations -->
+          <div class="cv-section">
+            <h2 class="cv-section-title">
+              <span class="cv-section-tag">[06]</span>
+              <span>COLLOQUIA &amp; AFFILIATIONS</span>
+            </h2>
+            <div class="cv-item-desc">
+              <ul>
+                <li><strong>Presentation:</strong> "De-Blackboxing the Machine: Humanist Interventions in Generative AI" — Undergraduate DH Colloquium, 2025.</li>
+                <li><strong>Exhibition:</strong> "16-Bit Interfaces for 21st-Century Archives" — Media Studies Student Showcase, 2026.</li>
+                <li><strong>Member:</strong> Association for Computers and the Humanities (ACH).</li>
+                <li><strong>Service:</strong> Student Representative, Campus Digital Ethics &amp; AI Advisory Committee.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         VIEW 6: AI USE LOG
+         ==================================================================== -->
+    <section id="view-ailog" class="hud-view">
+      <div class="panel-header-bar">
+        <div class="panel-title">
+          <span class="panel-title-tag">[AUDIT_LOG]</span>
+          <span>AI USE REGISTRY &amp; PROVENANCE</span>
+        </div>
+        <button class="btn-pixel btn-accent" id="btn-open-ailog-modal">
+          <span>+ LOG NEW AI QUERY</span>
+        </button>
+      </div>
+
+      <div class="transmission-box pixel-corners" style="margin-bottom: 1.25rem;">
+        <div class="transmission-header">
+          <span>// PROTOCOL REQUIREMENT:</span>
+          <span>RADICAL TRANSPARENCY IN COMPUTATION</span>
+        </div>
+        <p style="font-size: 0.9rem;">
+          Every interaction with generative language models, code synthesizers, or image generators must be recorded with 
+          the prompt, model recommendation, human modification, and intellectual rationale.
+        </p>
+      </div>
+
+      <!-- AI Log Table -->
+      <div style="overflow-x: auto;">
+        <table class="ailog-entries-table pixel-corners">
+          <thead>
+            <tr>
+              <th>DATE</th>
+              <th>TOOL USED</th>
+              <th>TASK / PROMPT</th>
+              <th>AI SUGGESTION</th>
+              <th>HUMAN DECISION</th>
+              <th>WHY / RATIONALE</th>
+            </tr>
+          </thead>
+          <tbody id="ailog-table-body">
+            <!-- Populated via JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="hud-footer pixel-corners">
+      <div class="footer-left">
+        <div class="led-diode"></div>
+        <span>DH 101 // SPRING 2026 // ZERO-BUILD RETRO INTERFACE</span>
+      </div>
+      <div class="footer-nav">
+        <a href="#home">HOME</a>
+        <a href="#makes">MAKES</a>
+        <a href="#reflections">REFLECTIONS</a>
+        <a href="#pages">PAGES</a>
+        <a href="#cv" style="color: var(--accent-magenta);">CV</a>
+        <a href="#ailog">AI LOG</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive AI Logger Modal -->
+  <div class="pixel-modal-backdrop" id="ailog-modal">
+    <div class="pixel-modal pixel-corners">
+      <div class="modal-header">
+        <h3>[+] RECORD AI USE ENTRY</h3>
+        <button class="btn-pixel btn-small" id="btn-close-ailog-modal">X</button>
+      </div>
+      <form id="ailog-form">
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="ai-input-date">DATE:</label>
+            <input type="date" id="ai-input-date" class="form-control" required />
+          </div>
+
+          <div class="form-group">
+            <label for="ai-input-tool">TOOL USED:</label>
+            <input type="text" id="ai-input-tool" class="form-control" placeholder="e.g. Claude 3.5 Sonnet, ChatGPT, Gemini, Midjourney" required />
+          </div>
+
+          <div class="form-group">
+            <label for="ai-input-prompt">TASK / PROMPT SUMMARY:</label>
+            <textarea id="ai-input-prompt" class="form-control" placeholder="What task did you prompt the AI to assist with?" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="ai-input-suggested">WHAT THE AI SUGGESTED:</label>
+            <textarea id="ai-input-suggested" class="form-control" placeholder="Describe the code, prose, or solution provided by the model" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="ai-input-decision">WHAT I ACCEPTED, CHANGED, OR REJECTED:</label>
+            <textarea id="ai-input-decision" class="form-control" placeholder="Explain your human modifications, edits, or rejections" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="ai-input-why">WHY (EVALUATION &amp; RATIONALE):</label>
+            <textarea id="ai-input-why" class="form-control" placeholder="Why did you make this decision?" required></textarea>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn-pixel btn-small" id="btn-cancel-modal">CANCEL</button>
+          <button type="submit" class="btn-pixel btn-amber">SAVE &amp; COPY MARKDOWN</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main JavaScript Engine -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
