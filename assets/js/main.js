@@ -1344,7 +1344,7 @@ AI's sustainability is mixed. Training and running large models use a lot of ele
       about: {
         title: 'About Me',
         file: 'pages/about.md',
-        content: `# About Me\n\n**Name:** Digital Humanities Scholar & Operative\n**Focus:** Critical AI Studies, Cultural Analytics, Computational Ethics\n**Course:** DH 101 – Spring 2026\n\nWelcome to my digital laboratory. This portfolio documents my computational makes, critical reflections, and philosophical interrogations throughout DH 101. My background bridges computer science, digital archival methods, and humanistic analysis. My objective is to demystify generative AI systems, critique their infrastructural footprints, and pioneer creative methods for computational culture.`
+        content: `# About Me\n\nI am a Health, Exercise, and Sport Studies (HESS) major at Denison University. This site is my portfolio for DH 101 (Spring 2026), where we explore how AI is changing the ways people create, read, and share work. Here you will find my weekly makes and reflections from the course.`
       },
       how_i_use_ai: {
         title: 'How I Use AI',
