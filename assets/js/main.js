@@ -278,7 +278,73 @@
         status: 'VERIFIED',
         badge: 'WEEK 01',
         file: 'makes/week01.md',
-        content: `# Week 1 – Reverse Engineering\n\n## The Artifact\nReverse engineered interface breakdown of commercial generative AI interfaces (prompt mechanics, token generation streaming, and latency telemetry).\n\n## Process Notes\n- Deconstructed prompt parsing cycles in browser network consoles.\n- Mapped request headers, streaming chunk sizes, and token limits.\n- Evaluated the perceptual psychology of the "streaming cursor" illusion.\n\n## Reflection\nMaking in the age of AI challenges traditional craft. When machines generate form, human agency shifts toward curation, contextual framing, and systemic critique.\n\n## Attribution & AI Use\n- Tools used: Chrome DevTools, Network Inspection, Markdown documentation\n- AI prompts (summary): Evaluated model temperature & latency tradeoffs\n- What AI generated: Baseline test queries\n- What you changed or decided: All system architecture diagrams and critical analysis`
+        artifactTitle: 'Week 1 Make: Reverse-Engineering a DH / AI Project',
+        artifactDoc: `# Week 1 Make: Reverse-Engineering a DH / AI Project
+
+**Project Chosen:** *Mapping the Republic of Letters* ([republicofletters.stanford.edu](http://republicofletters.stanford.edu))
+
+## 1. What Is Being Made?
+
+**What is the output of this project?**
+A map that is meant to layout the history and structure of the known, and unknown, history of data, knowledge, and other aspects of time.
+
+**What experience does it create for the user?**
+It is meant to create an extensive look at what has been discovered and learned throughout history, even before the times of discovery through our modern technology. What once took books and physical records now is accessible through virtual technology and the internet.
+
+## 2. What Is the Project Made *From*? (Data)
+
+**What counts as “data” here?**
+Past and present knowledge of history, specifically the republic of letters, and what can be archived as breakthroughs in the aspects of science, history, etc. Mainly what can be accessed from the past that once took scouring a library, to now only takes a search on a virtual database.
+
+**Where does it come from?**
+Past pieces of work like literature, research, and things that were recorded to better understand the world we live in, have been transferred from being hardcopy pieces to virtual documents with easier access. In the case of the article they focused on past historical figures writing letters, as well as mapping out the history of such significant letters.
+
+**What seems missing or excluded?**
+The article highlights that not all aspects of history have been perfectly recorded, so much of what has happened in history is up for interpretation by those in the present due to the fact that written history is not quantitative data, it is qualitative and up for interpretation.
+
+## 3. Tools, Algorithms, or Systems
+
+**What software, platforms, or models are involved?**
+The use of past texts, whether it is literature, academic records, research, etc., and turning them virtual to both preserve them and make the information more accessible. The article refers to this transfer as “big data”, and says that the making of big data helps to connect history, and make it “filtered, plotted, measured, parsed, and visualized.” (Edelstein).
+
+**Is AI used? If yes, where in the process?**
+AI was not mentioned in this project.
+
+**What steps feel automated vs. guided?**
+The majority of this process seems guided, I feel it would be much harder to feel automated when trying to transfer significant documents from hard copy, depending on the condition, to then being virtual where it is preserved and more accessible.
+
+## 4. Human Labor & Decisions
+
+**Who likely collected the data?**
+To achieve what this project has done there were likely many active members in the process of preserving the historical documents that were made virtual to better accessibility. Depending on how the documents were made virtual, the process could have taken much longer than anticipated. The letters that were studied were discovered and preserved by historians knowing of the importance of those who were involved with writing the letters.
+
+**Who cleaned, categorized, or interpreted it?**
+The authors and producers of the article were not responsible for virtualizing the documents, but they were the ones to try and make maps and visualizations to visualize history and the many significance of what these historical marks mean. Their visuals range from the total historical correspondence of Benjamin Franklin, all the way to British Grand Tour travelers in Italy through a time chart. The point was not just visualizing, but understanding the Republic of Letters in a historical context.
+
+**Where do you see human judgment shaping the outcome?**
+A lot of what they mention is the perception of history. These projects can get as many historical documents and artifacts as they can, but we will never be able to fully understand history to the extent of living in it. No matter how many times these letters are divulged and interpreted, our perception of them will likely not match the perception when they were originally written.
+
+## 5. Design as Argument
+
+**How do visual or interface choices shape meaning?**
+If you were to give someone a set of pieces to read and have them to interpret what it all means, you will likely receive a much different response than showing someone a visual aid that covers what all these pieces are trying to say. The visualization is a major helper in picking up the “why” behind the “what?” in the eyes of history.
+
+**What does the project make easy to see?**
+The project uses many historical examples to show that the visualization/mapping of history is an easier and more efficient way to gain better perception on what the historical information actually means. All in all, the project supports that visualizing information with an aid is more effective to gain better perspective.
+
+**What does it make hard to see?**
+Like all historical information, when it involves the far past in history we can never truly understand what is covered since we weren’t living in that time or understand what it was like to live in that time. We can form our own perceptions and opinions on what all the information means but there is not definitive right or wrong answer on the perception of history. The letters and mapping all have so much historical significance, but what makes them so interesting is the unknown aspects behind their history.
+
+## Project Reflection
+
+> What counts as “making” in this project? What changes when machines participate in making?
+
+The work of Edelstein and company was meant to both gain better access to historical information, like literature, research, etc., as well as help map and visualize the true meaning behind this history of the Republic of Letters. The letters that were researched had been made centuries in advance, it was the making of the visuals and mapping that was done by the research team. There was no use of Artificial Intelligence, but there is recurring usage of machines to help create these mappings of history, the creation of which is done by the researchers using machines as tools.
+
+To respond to the prompt, the idea of the “making” in this project was the researchers creating these sets, with the help of modern machines like online programs to help with the visual aspect to better understand the information. If these researchers were to have been using AI to generate these visuals it would have changed the idea of what making this project actually means. When the researchers use technology as an aid, rather than a generator, it would have challenged the thought of who is responsible for interpreting and mapping this important time in history.
+
+The article was published in 2017, a time with less usage of AI than currently in 2026. Had this project been done in this age of AI, I hypothesize that the methodology of mapping the Republic of Letters would have taken a much different course than it did here.`,
+        content: `## The Artifact\n**Project chosen:** *Mapping the Republic of Letters* (republicofletters.stanford.edu)\n\nA reverse-engineering breakdown of a DH project covering what is being made, what data it is made from, the tools and systems behind it, the human labor and decisions involved, and how its design works as an argument. Open the full document in the artifact panel above.\n\n## Process Notes\n**How did you make this?**\nUsing past literature, artifacts, etc. to piece together history itself, but still leave interpretation up to the viewer of all the given information.\n\n**What tools did you use?**\nPast literature and pieces of history that can be used to interpret what has been in the past.\n\n## Reflection\n> What counts as “making” in the age of AI? What might be gained/lost when machines participate in making?\n\nThe idea of "making" in the age of AI is creating something through combinations of human ideas, decisions, and technologies. AI usage can be considered part of the making process because it generates images, writing, designs, and other aspects of work. However, humans are still responsible for the final product and how what they make can be used, regardless of the involvement of AI. When machines participate in generating material, it makes it more efficient, sometimes even more creative, all in a shorter amount of time than the workload would normally take. AI often can create possibilities that humans may fail to consider, meaning it comes with great opportunities to better work. At the same time, something can be lost when machines are dominating the creative process. Human judgment, creativity, and a personal sense of ownership are less clear when AI is used as a complete generator rather than as a tool or aid for the product.`
       },
       {
         id: 'week02',
@@ -287,7 +353,48 @@
         status: 'VERIFIED',
         badge: 'WEEK 02',
         file: 'makes/week02.md',
-        content: `# Week 2 – Pattern & Humanity\n\n## The Artifact\nComparative semantic matrix analyzing human vs. algorithmic pattern recognition in poetry and literature.\n\n## Process Notes\n- Extracted stylistic patterns across 10 historic sonnets.\n- Cross-compared human emotional inflection with transformer attention weights.\n\n## Reflection\nAI reduces language to statistical probability distributions. While machines master syntax and cadence, subjective experience remains irreducibly human.\n\n## Attribution & AI Use\n- Tools used: Python, NLTK, spaCy\n- AI prompts: Semantic similarity benchmarking\n- What AI generated: Vector cosine distances\n- What you changed: Interpretative humanistic evaluation`
+        artifactTitle: 'AI Selfie: Original vs. Canva AI Renditions',
+        artifactDoc: `# AI Selfie
+
+**Tools:** Canva AI, computer camera.
+
+![Original webcam selfie taken from the shoulders up](assets/images/week02-original-selfie.jpg)
+*Original image: a normal selfie taken on my computer camera, from the shoulders up.*
+
+![First Canva AI rendition showing me taking a selfie with a phone in a conference room](assets/images/week02-ai-render-1.jpg)
+*AI rendition 1: prompted to show me taking the selfie from a different angle.*
+
+![Second Canva AI rendition showing me from behind holding a phone, seated at a conference table](assets/images/week02-ai-render-2.jpg)
+*AI rendition 2: prompted to show the same scene from the corner of the room.*
+
+The first image that I used as my base to upload to the AI, just a normal selfie where I can see myself from the shoulders up with little to no emotion expressed on my face. The first upload I did to Canva AI, I prompted the AI to create a picture of me taking the selfie, but from a different angle. The AI assumed that I had taken the photo on a phone due to the fact that in both renditions of the photo it shows an image of me taking the photo with a cellphone, even though it was originally taken on my computer. The first rendition of the photo by the AI did a great job of making an assumption on what the rest of my shirt looked like, as well as making my body structure very similar to the real thing. One of the main flaws made by the AI was the assumption of what the rest of the room looked like, by showing the chairs and table behind me that were not originally there.
+
+The second photo I originally asked for the AI to take what it made in the second photo and make a picture of me taking that selfie but with an angle from the corner of the room. What came from this prompt is not quite what I was hoping for, as all it seemed to do was rotate my position rather than rotate the position of where the picture is taken from. The AI still used these chairs and tables behind me as if I were in a conference room, likely assuming that the clear drawing panels behind me were indications of the room being a conference room. The AI still did a remarkable job of making my hair, clothes, and body structure resemble what I looked like, all while just building off of an image of me from the shoulders and above.
+
+Both images had a common theme, guessing or making assumptions in the face of the unknown. I saw myself in the images where I was expecting to see myself since they were in the original images, from the shoulders and below it looks realistic, yet when I really focus on it it becomes clear that the AI is guessing. This goes back to the idea of identity through AI. I see myself in the original aspects, yet in the face of what is unknown I don’t see myself as much in what the AI is guessing, like my body structure, my hair characteristics, etc.`,
+        content: `## The Artifact
+**AI Selfie:** an experiment using Canva AI to re-imagine a webcam selfie from new camera angles, then comparing what the AI got right against what it had to guess. Open the document in the artifact panel above to see the original photo, both AI renditions, and my analysis.
+
+## Process Notes
+**How did you make this?**
+I took a plain selfie on my computer camera and uploaded it to Canva AI. I prompted it to create a picture of me taking the selfie from a different angle, then prompted it again to show that new image from the corner of the room. I compared each rendition against the original to see what the AI reproduced and what it invented.
+
+**What tools did you use?**
+Canva AI and my computer camera.
+
+**What decisions did you make?**
+I used a neutral, shoulders-up selfie as the base so I could see how the AI filled in everything outside the frame. I built the second prompt off of the first AI rendition instead of the original photo, and I judged both results on how much of "me" survived versus how much the AI had to guess.
+
+## Reflection
+> Can AI help us define what it means to be human, or does it reduce us to patterns?
+
+AI can help us define what it means to be human, but only if we treat its patterns as a mirror rather than a final answer. AI is good at recognizing patterns in language, behavior, and culture, which can reveal our fears, values, contradictions, and ways of making meaning. However, humans are more than their patterns because we can recognize them, challenge them, change them, and make choices that surprise even ourselves. AI may help describe how humans tend to be, but the question of what we should become is still ours to answer. The usage of AI consistently can be seen as a clear differentiator to the whole idea of humanizing work, a set of work generated by AI is much more likely to consist of patterns and consistencies than a set of the same work that only uses AI as a helper rather than a generator. AI as an aid helps instill the humanized aspect as opposed to strictly generated work.
+
+## Attribution & AI Use
+- Tools used: Canva AI, computer camera
+- AI prompts (summary): (1) Create a picture of me taking this selfie from a different angle. (2) Take that image and show me taking the selfie from an angle in the corner of the room.
+- What AI generated: Both edited images, including the phone in my hand, the rest of my shirt and body, and the conference room background (chairs, table, window).
+- What you changed or decided: I took the original photo, wrote the prompts, chose to build the second prompt off the first rendition, and wrote the analysis and reflection.`
       },
       {
         id: 'week03',
@@ -753,6 +860,18 @@
 
         <div class="artifact-showcase pixel-corners">
           <div class="artifact-showcase-badge">[ ARTIFACT PREVIEW CONTAINER ]</div>
+          ${make.artifactDoc ? `
+          <details class="artifact-doc">
+            <summary class="btn-pixel">
+              <span class="artifact-doc-open">[ OPEN DOCUMENT ]</span>
+              <span class="artifact-doc-close">[ CLOSE DOCUMENT ]</span>
+              <span>${make.artifactTitle || make.title}</span>
+            </summary>
+            <div class="artifact-doc-body markdown-body">
+              ${parseMarkdown(make.artifactDoc)}
+            </div>
+          </details>
+          ` : `
           <div class="artifact-placeholder">
             <div style="font-family: var(--font-pixel); font-size: 0.85rem; color: var(--accent-cyan); margin-bottom: 0.75rem;">
               👾 16-BIT ARTIFACT MODULE READY
@@ -762,6 +881,7 @@
               Place images in <code>assets/images/</code> and embed via standard Markdown.
             </div>
           </div>
+          `}
         </div>
 
         <div class="make-sections-wrapper markdown-body">

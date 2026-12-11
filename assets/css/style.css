@@ -927,6 +927,31 @@ body.scanlines-on .crt-overlay {
   letter-spacing: 0.05em;
 }
 
+.artifact-doc > summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: center;
+}
+.artifact-doc > summary::-webkit-details-marker { display: none; }
+.artifact-doc .artifact-doc-close { display: none; }
+.artifact-doc[open] .artifact-doc-open { display: none; }
+.artifact-doc[open] .artifact-doc-close { display: inline; }
+
+.artifact-doc-body {
+  text-align: left;
+  margin-top: 1.25rem;
+  padding: 1.25rem 1.5rem;
+  border: 2px solid var(--border-dim);
+  background: var(--bg-deep);
+  max-height: 75vh;
+  overflow-y: auto;
+}
+.artifact-doc-body > :first-child { margin-top: 0; }
+
 .make-sections-wrapper {
   margin-top: 1.5rem;
 }
