@@ -24,10 +24,10 @@ One of the main aspects of power that is revealed by the connections is the data
 
 ## Process Notes
 **How did you make this?**
-I chose the AI Supply Chain option and broke the chain into six stages: Natural Elements, Processing/Manufacturing Elements, Infrastructure and Energy Elements, AI Development and Use, Transportation and Distribution, and Disposal and Recovery. I built a network map connecting the stages in order, then attached each article and source to the stage it covers.
+I chose the AI Supply Chain option and broke the chain into six stages: Natural Elements, Processing/Manufacturing Elements, Infrastructure and Energy Elements, AI Development and Use, Transportation and Distribution, and Disposal and Recovery. I built a network map in Kumu connecting the stages in order, then attached each article and source to the stage it covers.
 
 **What tools did you use?**
-A network-mapping tool to build the diagram, plus the articles and reports shown on the map (including the Stanford AI Index and the Global E-Waste Monitor).
+Kumu to build the diagram, plus the articles and reports shown on the map (including the Stanford AI Index and the Global E-Waste Monitor).
 
 **What decisions did you make?**
 I organized the map around the life cycle of AI hardware, from raw minerals to e-waste, so the gaps would be visible. Seeing how few sources covered transportation and especially disposal became one of the main findings of the project.
@@ -38,7 +38,7 @@ I organized the map around the life cycle of AI hardware, from raw minerals to e
 AI reshapes some of the main structures when utilized highly that was comprised primarily of manual labor that was comprised of human workers. When major powers use AI as a major contributor to the labor system it takes so much away from the average worker that lost their job from the convenience of AI. On top of this the instillment of data centers to maintain the use of AI is taking major tolls on the environment when looking at what it does to water supply, power usage, etc. All this shows that even when AI is more convenient for the overall labor rate, it takes away from the human population the fraction of the job force that AI covers, this making it less fortunate for the world and environment.
 
 ## Attribution & AI Use
-- Tools used: Network-mapping tool, articles and reports on the AI supply chain
+- Tools used: Kumu, articles and reports on the AI supply chain
 - AI prompts (summary): None. This make is a research map built from sources.
 - What AI generated: Nothing. The map's structure and connections are my own.
 - What you changed or decided: I chose the six stages, selected and sorted the sources, built the map, and wrote the analysis and reflection.
