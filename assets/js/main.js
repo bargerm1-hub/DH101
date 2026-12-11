@@ -881,7 +881,50 @@ AI reshapes some of the main structures when utilized highly that was comprised 
         status: 'VERIFIED',
         badge: 'WEEK 08',
         file: 'makes/week08.md',
-        content: `# Week 8 – Networks of Knowledge & Power\n\n## The Artifact\nNetwork graph visualizing foundational citation networks and corporate sponsorship in top machine learning conferences.\n\n## Process Notes\n- Scraped paper citation metadata.\n- Calculated betweenness centrality and community modularity in Gephi.\n\n## Reflection\nNetwork graphs do not merely reveal power; they reflect the biases of what gets indexed. Examining these structures demystifies the academic-industrial complex of contemporary AI.\n\n## Attribution & AI Use\n- Tools used: Gephi, NetworkX, Python\n- What you changed: Graph clustering thresholds, layout parameters, and narrative critique`
+        artifactTitle: 'The Forgetting Song: One Set of Lyrics, Five Genres',
+        artifactDoc: `### The Forgetting Song: One Set of Lyrics, Five Genres
+
+**Primary AI used:** [Suno | AI Music](https://suno.com/discover)
+
+**Listen to the five selected songs:**
+- [Forgetting song: Country style](https://suno.com/s/k7BWBwqYr4gIEwlb)
+- [Forgetting song: Opera style](https://suno.com/s/NDDYPsd3wGgN1ZPN)
+- [Forgetting song: Jazz style](https://suno.com/s/1CeRz6gEyfO8VQd3)
+- [Forgetting song: Punk Rock style](https://suno.com/s/8RHzhphY0jVq4D6U)
+- [Forgetting song: Nu Metal style](https://suno.com/s/CYxC5TsRTgB6rulb)
+
+For all pieces I used the same set of lyrics that seemed humorous, a song about forgetting the song. Each style that was selected was random, as the artist they are all styles I have a basic taste in with real songs. I was hoping to use the exact same lyrics for each song, and then use the most differing genres of music to discover how wide the spectrum of creativity is for the AI when making the songs. Some of the ones that were rejected were the ones with genres or themes that, in my eyes, didn’t push major boundaries on creativity. Some of the things done well in the selected songs were their ability to blend with the genre so well. The AI didn’t do too much with the ones that were selected, the AI kept it simple to the genre and it was very well executed.
+
+#### Process
+
+Suno was the primary AI technology that was used, this deals with generating music in different genres, tones, lyrics, etc. For all of the songs that were generated the same lyrics were prompted for the AI to use as the lyrics for the songs, this was mainly for me to tell if the lyrics were a factor in creativity for the AI or if the change in genre was enough to make the songs as different as they were. In the end it was around 14 songs total generated, some being more similar to each other than others. I tried to get all songs to have a very different style to them, primarily by changing the genre of each generated song. One of the main things I found was that when asking the AI to generate the same song in a different genre it lacked the creative aspect of changing up the song for the genre, the go-to move done by the system was to just generate a new instrumental to match the genre and then just keep the same lyrics and nearly keep the same rhythm.
+
+#### Artist Statement
+
+I asked an AI to write songs about forgetting the lyrics to the song. Suno was very capable at the task. In seconds it produced complete, polished tracks in genres from country to opera, with convincing vocals, clean production, and arrangements that matched each style. Technical execution was never the problem. What was missing was intention. The system did not forget anything. When a track “stumbled,” it was performing a stumble it had learned from human recordings, delivered with perfect timing. A song about forgetting, made by a system that cannot forget, is the central irony of this project. The humanized effect was often convincing, but it was imitation rather than experience. The hesitation sounded human because humans made the recordings it learned from. The creativity lived in my decisions. I chose the premise, wrote the lyrics so the forgetting would be audible, and picked genre as the single variable. Most of all, I curated. Out of 16 pieces, I kept 5 because I saw these as the best and most original to themselves compared to the other pieces. I rejected pieces that sang the lyrics flawlessly, which was a failure of the concept even when it was a success of the technology. Creativity, then, is not generation but judgment: deciding what is worth keeping and why. I knew a piece was “good” when the lyrics and the rhythm all came together in a “humanized” way that showed practical music abilities, if anything what made a piece worth scrapping was if it almost sounded too perfect where no human could have made the piece. The machine supplied endless options, and the human supplied the standard for choosing among them.`,
+        content: `## The Artifact
+**The Forgetting Song:** one set of humorous lyrics about forgetting the lyrics to the song, generated by Suno AI in five very different genres to test how wide the AI’s creative range really is when the genre is the only thing that changes. Open the document in the artifact panel above for links to all five songs, my process, and my artist statement.
+
+## Process Notes
+**How did you make this?**
+I wrote one set of humorous lyrics about forgetting the lyrics to the song, then had Suno generate that same song again and again in different genres. Out of all the tracks it generated, I kept the five that felt the most original and the most “humanized”: country, opera, jazz, punk rock, and nu metal.
+
+**What tools did you use?**
+Suno (AI music generation).
+
+**What decisions did you make?**
+I kept the lyrics identical and made genre the single variable, so I could tell whether the genre alone was enough to change the songs. I curated the results, rejecting tracks that sang the lyrics flawlessly or didn’t push creative boundaries, and keeping the ones where the forgetting actually came through.
+
+## Reflection
+**Prompt:** Who is visible/invisible in AI networks? How does visualization reveal or obscure power?
+
+In my opinion, AI networks make certain people and resources visible while hiding others. The companies, developers, and powerful technology leaders behind AI are often the most visible because they control its development and receive recognition for its success. However, the workers who mine materials, manufacture computer chips, maintain data centers, and handle electronic waste are often overlooked. Visualization can reveal these hidden connections by showing how AI depends on labor, natural resources, transportation, and energy from around the world. At the same time, visualizations can obscure power by focusing mainly on technology and innovation while leaving out environmental damage, labor conditions, and inequality. I think it is important to look beyond the final product and understand the entire network behind AI because doing so reveals who benefits from the technology and who bears its costs.
+
+## Attribution & AI Use
+- Tools used: Suno
+- AI prompts (summary): The same set of lyrics about forgetting the song, prompted in a different genre each time (country, opera, jazz, punk rock, nu metal, and others).
+- What AI generated: All of the music: instrumentals, vocals, production, and arrangements for every track.
+- What you changed or decided: I wrote the lyrics, chose the premise and the genres, curated the five tracks kept out of everything generated, and wrote the analysis and artist statement.`
       },
       {
         id: 'week09',
