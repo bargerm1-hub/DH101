@@ -3,3 +3,4 @@
 # Week 13 Reflection
 
 Reflect 13: Do we imagine AI futures as utopian, dystopian, or something in between? What do those visions reveal about us?
+I imagine AI futures as in-between, and mostly as ordinary and bureaucratic rather than apocalyptic or paradise-like. The 2041 notice I made has real comforts, like bereavement leave and honest disclosure, but they sit inside a system where the company still owns the memories and sets the price, so each benefit comes with a cost. I think that mix says something about us today: we argue over whether AI will save or destroy us, while the more likely story is about who owns the infrastructure, the data and the terms of the relationship. Utopian and dystopian stories both let us treat the future as something that happens to us, but the in-between version shows that the outcome depends on rules, ownership and pricing that people are deciding now.

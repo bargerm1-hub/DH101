@@ -3,3 +3,4 @@
 # Week 5 Reflection
 
 Reflect 5: How does AI alter authorship and remix culture? Who owns AI-made art?
+With the use of AI in creating something it is hard to give credit to the human creator that uses AI as a generator to create what gets made, however using AI as a way of generating art does not take the authorship credit away from the person making the piece. Even though the actual labor/work that is done to create the artwork is not done by the person using the AI, but making art with AI is not a simple task as the AI needs proper guidance on what the piece is meant to be seen as. As we have done past projects in class it was made clear that without specific directions and guidance for the AI, the final product from an AI is almost never exactly what is expected when first generated. Though the AI is what generates an art to be done, the authorship credit is still good to go to the person utilizing AI to make whatever art is being made.
