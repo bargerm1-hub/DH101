@@ -938,6 +938,8 @@ In my opinion, AI networks make certain people and resources visible while hidin
 
 **Built with:** Twine
 
+**[▶ Play Under Review](assets/games/under-review.html)** (opens in a new tab)
+
 #### Design
 
 *Under Review* is a short interactive story about a job interview run by an AI called HALE. You play a candidate who has to decide, question by question, how much of yourself to show. The game is about authenticity under surveillance: the interview looks like a conversation, but every answer is also data. Three choices matter most. First, whether you consent to HALE recording your voice and face, and whether you ask what happens to that data. Second, how you answer "tell me about a time you failed" and "why do you want this job," where you can give a polished, keyword-heavy answer or a plain, true one. Third, whether you accept HALE's offer to coach you toward the phrasing that scored well for past hires. These choices matter because each one trades being believed against being hired, and the game never lets you maximize both. The mechanics carry the argument. Behind the scenes, three variables track trust, fit, and performance. Performing raises fit, while honesty raises trust but often lowers fit. You can't see the numbers until the end, when HALE shows you its file. That mirrors real hiring software, where candidates are scored on criteria they can't inspect. The endings depend on the pattern of your choices rather than any single answer, so there is no correct route, only different costs. A fourth ending is available only by closing the laptop. This borrows from Harrer's idea of radical jamming: the one way to avoid being scored by a system that rewards performance is to refuse its format. As a static story, this would be an account of someone else's compromise. As a game, you make the compromise yourself and feel the pull of the answer that scores better, and that discomfort is the point.
@@ -959,7 +961,7 @@ Claude for brainstorming, drafting, and code.
 
 I use AI as a drafting and checking partner, not as the author of my ideas. I disclose where it contributed, I rewrite what it produces until it sounds like me and says what I mean, and I don't submit text I couldn't defend or explain. I treat AI output as a first draft that I'm responsible for.`,
         content: `## The Artifact
-**Under Review:** a short interactive story, built in Twine, about a job interview run by an AI called HALE. The player decides, question by question, how much of themselves to show, while hidden variables score every answer. Open the document in the artifact panel above for the game design, my artist statement, and how I used AI.
+**Under Review:** a short interactive story, built in Twine, about a job interview run by an AI called HALE. The player decides, question by question, how much of themselves to show, while hidden variables score every answer. **[▶ Play Under Review](assets/games/under-review.html)** in a new tab, or open the document in the artifact panel above for the game design, my artist statement, and how I used AI.
 
 ## Process Notes
 **How did you make this?**
